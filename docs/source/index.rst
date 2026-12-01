@@ -36,9 +36,14 @@ Its main entry points, **NESTOR** (classification) and **NESTOR_SURV** (survival
 
 .. toctree::
    :maxdepth: 2
-   :caption: Reference
+   :caption: Results explorer
 
    modules/viewer
+
+.. toctree::
+   :maxdepth: 2
+   :caption: Reference
+
    outputs
    reproducing
    faq
