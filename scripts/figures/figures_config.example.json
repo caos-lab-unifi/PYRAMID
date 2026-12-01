@@ -1,0 +1,13 @@
+{
+  "battery": "/path/to/NESTOR/battery_NESTOR.tsv",
+  "override": {},
+  "runtime_files": [],
+  "prior_correction": "/path/to/NESTOR/prior_correction",
+  "nestor_surv": "/path/to/NESTOR_SURV/RADCURE/results/NESTOR_SURV",
+  "nestor_surv_clinical": "/path/to/NESTOR_SURV/RADCURE/results/NESTOR_SURV_clinical",
+  "parameters_json": "../../parameters.json",
+  "task_metadata": "/path/to/NESTOR/resources/task.csv",
+  "binary_clinical": "/path/to/NESTOR/RADCURE/results/binary_clinical_reference",
+  "battery_auc": "/path/to/NESTOR/battery_NESTOR_auc.tsv",
+  "out": "/path/to/figures"
+}

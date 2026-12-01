@@ -1,0 +1,3 @@
+task	outdir
+dataset_A	/path/to/results/NESTOR_dataset_A
+dataset_B	/path/to/results/NESTOR_dataset_B

@@ -1,0 +1,55 @@
+# Exact Python environment of the PYRAMID results in the manuscript (battery-v2,
+# Python 3.10.20, Linux), from environment.txt of the battery-v2 runs.
+# Reproduce:  conda create -n PYRAMID python=3.10 && conda activate PYRAMID
+#             pip install -r requirements-lock.txt && pip install -e . --no-deps
+asttokens==3.0.1
+autograd-gamma==0.5.0
+autograd==1.8.0
+contourpy==1.3.2
+cycler==0.12.1
+decorator==5.2.1
+ecos==2.0.14
+exceptiongroup==1.3.1
+executing==2.2.1
+fonttools==4.62.1
+formulaic==1.2.1
+imbalanced-learn==0.14.1
+interface-meta==1.3.0
+ipython==8.39.0
+jedi==0.20.0
+joblib==1.5.3
+kiwisolver==1.5.0
+lifelines==0.30.0
+matplotlib-inline==0.2.2
+matplotlib==3.10.8
+narwhals==2.19.0
+numexpr==2.14.1
+numpy==2.2.6
+osqp==0.6.7.post3
+packaging==26.0
+pandas==2.3.3
+parso==0.8.7
+pexpect==4.9.0
+pillow==12.2.0
+plotly==6.7.0
+prompt_toolkit==3.0.52
+ptyprocess==0.7.0
+pure_eval==0.2.3
+Pygments==2.20.0
+pyparsing==3.3.2
+python-dateutil==2.9.0.post0
+pytz==2026.1.post1
+qdldl==0.1.9.post1
+scikit-learn==1.6.1
+scikit-survival==0.25.0
+scipy==1.15.3
+seaborn==0.13.2
+six==1.17.0
+sklearn-compat==0.1.5
+stack-data==0.6.3
+threadpoolctl==3.6.0
+traitlets==5.15.0
+typing_extensions==4.15.0
+tzdata==2026.1
+wcwidth==0.7.0
+wrapt==2.1.2

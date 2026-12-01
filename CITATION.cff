@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use PYRAMID, please cite it as below."
+title: "PYRAMID: PYthon Radiomics And Machine learnIng Data analysis"
+type: software
+version: 1.0.0
+authors:
+  - family-names: Romagnoli
+    given-names: Simone
+    email: simone.romagnoli@unifi.it
+    affiliation: "Cancer Omics Laboratory, Department of Experimental and Clinical Biomedical Sciences \"Mario Serio\", University of Florence"
+license: MIT
+repository-code: "https://github.com/caos-lab-unifi/PYRAMID"
+url: "https://pyramid-caos.readthedocs.io"

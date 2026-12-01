@@ -1,0 +1,33 @@
+# Test suite (tests/) and documentation build on every push and pull request.
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+          cache: pip
+      - name: Install PYRAMID with the test extra
+        run: pip install -e ".[test]"
+      - name: Run the tests
+        run: pytest
+
+  docs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+          cache: pip
+      - name: Install the documentation requirements
+        run: pip install -r docs/requirements.txt
+      - name: Build the documentation (warnings are errors, as on Read the Docs)
+        run: sphinx-build -W -b html docs/source docs/build/html

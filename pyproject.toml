@@ -1,0 +1,60 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "PYRAMID"
+version = "1.0.0"
+description = "PYthon Radiomics And Machine learnIng Data analysis"
+license = {text = "MIT"}
+authors = [
+    {name = "Simone Romagnoli", email = "simone.romagnoli@unifi.it"}
+]
+requires-python = ">=3.10,<3.11"
+# Exact versions = the environment that produced the results of the manuscript
+# (Python 3.10.20). Unpinned dependencies let pip change numpy/scipy when a
+# new package is added (seen with archetypes: numpy 2.2.6 -> 1.26.4, scipy 1.15.3 -> 1.11.4),
+# which changes the numbers. Full environment, transitive dependencies included:
+# requirements-lock.txt.
+dependencies = [
+    "pandas==2.3.3",
+    "numpy==2.2.6",
+    "scikit-learn==1.6.1",
+    "scikit-survival==0.25.0",
+    "scipy==1.15.3",
+    "plotly==6.7.0",
+    "joblib==1.5.3",
+    "imbalanced-learn==0.14.1",
+    "matplotlib==3.10.8",
+    "seaborn==0.13.2",
+    "lifelines==0.30.0"
+]
+
+# Only for the manuscript scripts (scripts/figures: .xlsx copies of the supplementary
+# tables; without it the tables are written as TSV only): pip install -e .[figures]
+[project.optional-dependencies]
+figures = ["openpyxl>=3.1"]
+# Test suite (tests/, run in CI): pip install -e .[test] && pytest
+test = ["pytest>=8"]
+# Interactive results explorer (PYRAMID VIEWER): pip install -e .[viewer]
+viewer = ["streamlit==1.50.0"]
+
+[project.urls]
+Homepage = "https://github.com/caos-lab-unifi/PYRAMID"
+Documentation = "https://pyramid-caos.readthedocs.io"
+
+[project.scripts]
+PYRAMID = "PYRAMID.PYRAMID:main"
+
+[tool.setuptools]
+include-package-data = true
+
+# Every sub-package (PYRAMID.NESTOR, PYRAMID._engine, ...), not only the top-level one:
+# with packages = ["PYRAMID"] a normal (non-editable) install - pip install . or from
+# GitHub - contained only PYRAMID/*.py and every module command failed on import.
+[tool.setuptools.packages.find]
+include = ["PYRAMID*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
