@@ -29,6 +29,8 @@ Input data
 
 Each task is a fixed training/test split: a features file and a clinical file for each set, tab-separated, with a ``ptid`` column (one row per patient). The features file contains ``ptid`` and the radiomic features only; the clinical file contains ``ptid`` and the label (and, for survival, ``OS.time`` and ``OS.status``). No patient may appear in both sets. The datasets, their sources, the feature extraction settings and the split sizes are listed in Supplementary Table S1 and in the Supplementary Methods.
 
+The PyRadiomics parameter file used to extract the RADCURE features is ``scripts/feature_extraction/RADCURE.config.yaml``; it is also attached to the `v1.0.0 release <https://github.com/caos-lab-unifi/PYRAMID/releases/tag/v1.0.0>`__.
+
 .. list-table:: Tasks and labels
    :widths: 46 24
    :header-rows: 1
@@ -134,6 +136,8 @@ The scripts in ``scripts/`` read the outputs of the runs above and never write i
      - Optional: recomputes the one-SE models of rule v1 (fewest features) and v2 (complexity class, then features) from the exported one-SE band, with checks against NESTOR. Not needed for the figures (Fig. S5 reads the NESTOR exports directly).
    * - ``figures/``
      - One script per figure and the supplementary tables, all run by ``make_all.sh`` (below).
+   * - ``feature_extraction/RADCURE.config.yaml``
+     - Not a script: the PyRadiomics parameter file used to extract the RADCURE features (see Input data above).
 
 .. code-block:: bash
 
